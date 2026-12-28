@@ -1,4 +1,4 @@
-#BG REMOVER
+# BG REMOVER
 
 A Simple GUI Background Removal Tool for Game Developers
 I built this lightweight desktop tool to make game asset creation easier. When you're making coins, character sprites, or UI elements, you need clean, transparent cutouts — and doing that manually in an image editor is slow. This tool wraps the rembg library in a simple GUI so you can remove backgrounds in a few clicks.
